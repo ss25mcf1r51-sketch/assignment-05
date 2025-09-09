@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>My Stylish Blog</title>
+  <link rel="stylesheet" href="style.css"/>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto&family=Playfair+Display&family=Pacifico&display=swap" rel="stylesheet">
+  <script>
+    function rippleEffect(e) {
+      const button = e.currentTarget;
+      const circle = document.createElement("span");
+      circle.classList.add("ripple");
+      const diameter = Math.max(button.clientWidth, button.clientHeight);
+      circle.style.width = circle.style.height = ${diameter}px;
+      circle.style.left = ${e.clientX - button.offsetLeft - diameter / 2}px;
+      circle.style.top = ${e.clientY - button.offsetTop - diameter / 2}px;
+      button.appendChild(circle);
+      setTimeout(() => circle.remove(), 600);
+    }
+  </script>
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <div class="logo">MyBlog</div>
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#blog">Blog</a>
+      <a href="#categories">Categories</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="home" class="hero">
+    <h1><span class="font1">Welcome</span> <span class="font2">to SEKHAR'S blog</span></h1>
+    <button onclick="rippleEffect(event)">Read Blog</button>
+  </section>
+
+  <!-- Blog Section -->
+  <section id="blog" class="blog-section">
+    <h2>Latest Posts</h2>
+    <div class="blog-cards">
+      <div class="card">
+        <img src="my blog 11.jpeg" alt="Blog 1">
+        <h3>Blog Post One</h3>
+        <p>My First Blog At KASHMIR.</p>
+      </div>
+      <div class="card">
+        <img src="my blog 2.jpeg" alt="Blog 2">
+        <h3>Blog Post Two</h3>
+        <p>My Second Blog At LEH-LADAKH.</p>
+      </div>
+      <div class="card">
+        <img src="my blog 3.jpeg" alt="Blog 3">
+        <h3>Blog Post Three</h3>
+        <p>My Third Blog At NANDANKANAN ZOO.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Categories Section -->
+  <section id="categories" class="categories">
+    <h2>Categories</h2>
+    <div class="category-buttons">
+      <button class="circle-btn">Tech</button>
+      <button class="circle-btn">Life</button>
+      <button class="circle-btn">Travel</button>
+      <button class="circle-btn">Food</button>
+    </div>
+  </section>
+
+  <!-- Subscribe Section -->
+  <section class="subscribe">
+    <h2>Subscribe to our Newsletter</h2>
+    <form>
+      <input type="text" placeholder="Your Name" required>
+      <input type="email" placeholder="Your Email" required>
+      <button type="submit" class="glow-btn">Subscribe</button>
+    </form>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="social-icons">
+      <span class="icon">🌐</span>
+      <span class="icon">📘</span>
+      <span class="icon">📸</span>
+    </div>
+    <p>© 2025 MyBlog. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
